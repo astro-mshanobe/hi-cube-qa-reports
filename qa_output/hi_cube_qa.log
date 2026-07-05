@@ -1,0 +1,459 @@
+2026-07-04 16:49:11 INFO    hi_cube_qa starting (session mode)
+2026-07-04 16:49:11 INFO    Config : QAConfig(sessions=4, products=['dirty', 'image'])
+2026-07-04 16:49:11 INFO    Output : ./qa_output
+2026-07-04 16:49:11 INFO    Plots  : downsampled to <= 2000 points/trace (Bad channels kept; CSVs full-res)
+2026-07-04 16:49:23 INFO    PNG export: kaleido OK
+2026-07-04 16:49:23 INFO    ======================================================================
+2026-07-04 16:49:23 INFO    SESSION 1/4 : /idia/projects/uct-mega-hi/G23/1598036468_sdp_l0/caracal
+2026-07-04 16:49:23 INFO    ======================================================================
+2026-07-04 16:49:29 INFO    Session 1598036468_sdp_l0: 12 unit(s) across 5 pointing(s)
+  p19/cube_1       [dirty, image]
+  p19/cube_2       [dirty, image]
+  p20/cube_1       [dirty, image]
+  p20/cube_2       [dirty, image]
+  p20/cube_3       [dirty, image]
+  p28/cube_1       [dirty, image]
+  p28/cube_2       [dirty, image]
+  p34/cube_1       [dirty, image]
+  p34/cube_2       [dirty, image]
+  p34/cube_3       [dirty, image]
+  p40/cube_1       [dirty, image]
+  p40/cube_2       [dirty, image]
+2026-07-04 16:49:30 INFO      Flag reports: 24 JSON(s) via 'output_hi_1gc/diagnostic_plots/*-flagging-summary-*.json'
+2026-07-04 16:49:30 INFO      Flagged fraction [auto (per-pointing target-summary)]: p08=0.13, p16=0.13, p19=0.13, p20=0.14, p28=0.13, p34=0.13, p40=0.13 (default 0.13)
+2026-07-04 16:49:30 INFO      N_ant [1598036468_sdp_l0-summary.json (ANT.NAME, 58 antennas)] = 58
+2026-07-04 16:49:30 INFO    ------------------------------------------------------------
+2026-07-04 16:49:30 INFO      Unit p19/cube_1: ['dirty', 'image']
+2026-07-04 17:06:39 INFO        df = 26.123 kHz | n_ant = 58 (1598036468_sdp_l0-summary.json (ANT.NAME, 58 antennas)) | nfac = 1.20 (auto (robust=-0.5)) | flagfrac = 0.13 | theory(mid) = 1.3888 mJy/beam | 4783 ch | PBcor=False
+2026-07-04 17:06:39 INFO        [c1-dirty] median RMS = 1.9623 mJy | RMS/theory = 1.41x | 3sig N_HI(20) = 8.43e+19 | G/W/B = 4136/534/113
+2026-07-04 17:06:39 INFO          kurtosis: 5.6% Bad, 84.5% Warn | 269 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 113 ch RMS-bad but Gaussian
+2026-07-04 17:06:39 INFO        [c1-image] median RMS = 1.9574 mJy | RMS/theory = 1.41x | 3sig N_HI(20) = 8.41e+19 | G/W/B = 4245/425/113
+2026-07-04 17:06:39 INFO          kurtosis: 4.6% Bad, 86.3% Warn | 222 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 113 ch RMS-bad but Gaussian
+2026-07-04 17:06:45 INFO    ------------------------------------------------------------
+2026-07-04 17:06:45 INFO      Unit p19/cube_2: ['dirty', 'image']
+2026-07-04 17:24:49 INFO        df = 26.123 kHz | n_ant = 58 (1598036468_sdp_l0-summary.json (ANT.NAME, 58 antennas)) | nfac = 1.20 (auto (robust=-0.5)) | flagfrac = 0.13 | theory(mid) = 1.3888 mJy/beam | 4783 ch | PBcor=False
+2026-07-04 17:24:49 INFO        [c2-dirty] median RMS = 1.9623 mJy | RMS/theory = 1.41x | 3sig N_HI(20) = 8.43e+19 | G/W/B = 4136/534/113
+2026-07-04 17:24:49 INFO          kurtosis: 5.6% Bad, 84.5% Warn | 269 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 113 ch RMS-bad but Gaussian
+2026-07-04 17:24:49 INFO        [c2-image] median RMS = 1.9171 mJy | RMS/theory = 1.38x | 3sig N_HI(20) = 8.20e+19 | G/W/B = 4523/128/132
+2026-07-04 17:24:49 INFO          kurtosis: 62.1% Bad, 33.7% Warn | 2950 ch non-Gaussian w/ RMS OK, 21 ch bad on both, 111 ch RMS-bad but Gaussian
+2026-07-04 17:24:54 INFO    ------------------------------------------------------------
+2026-07-04 17:24:54 INFO      Unit p20/cube_1: ['dirty', 'image']
+2026-07-04 17:41:44 INFO        df = 26.123 kHz | n_ant = 58 (1598036468_sdp_l0-summary.json (ANT.NAME, 58 antennas)) | nfac = 1.20 (auto (robust=-0.5)) | flagfrac = 0.14 | theory(mid) = 1.3967 mJy/beam | 4783 ch | PBcor=False
+2026-07-04 17:41:44 INFO        [c1-dirty] median RMS = 4.6156 mJy | RMS/theory = 3.30x | 3sig N_HI(20) = 1.98e+20 | G/W/B = 0/0/4783
+2026-07-04 17:41:44 INFO          kurtosis: 97.8% Bad, 0.0% Warn | 0 ch non-Gaussian w/ RMS OK, 4680 ch bad on both, 103 ch RMS-bad but Gaussian
+2026-07-04 17:41:44 INFO        [c1-image] median RMS = 4.5540 mJy | RMS/theory = 3.26x | 3sig N_HI(20) = 1.95e+20 | G/W/B = 0/0/4783
+2026-07-04 17:41:44 INFO          kurtosis: 97.8% Bad, 0.0% Warn | 0 ch non-Gaussian w/ RMS OK, 4680 ch bad on both, 103 ch RMS-bad but Gaussian
+2026-07-04 17:41:49 INFO    ------------------------------------------------------------
+2026-07-04 17:41:49 INFO      Unit p20/cube_2: ['dirty', 'image']
+2026-07-04 17:58:51 INFO        df = 26.123 kHz | n_ant = 58 (1598036468_sdp_l0-summary.json (ANT.NAME, 58 antennas)) | nfac = 1.20 (auto (robust=-0.5)) | flagfrac = 0.14 | theory(mid) = 1.3967 mJy/beam | 4783 ch | PBcor=False
+2026-07-04 17:58:51 INFO        [c2-dirty] median RMS = 4.6156 mJy | RMS/theory = 3.30x | 3sig N_HI(20) = 1.98e+20 | G/W/B = 0/0/4783
+2026-07-04 17:58:51 INFO          kurtosis: 97.8% Bad, 0.0% Warn | 0 ch non-Gaussian w/ RMS OK, 4680 ch bad on both, 103 ch RMS-bad but Gaussian
+2026-07-04 17:58:51 INFO        [c2-image] median RMS = 4.4395 mJy | RMS/theory = 3.18x | 3sig N_HI(20) = 1.90e+20 | G/W/B = 0/120/4663
+2026-07-04 17:58:51 INFO          kurtosis: 97.8% Bad, 0.0% Warn | 120 ch non-Gaussian w/ RMS OK, 4560 ch bad on both, 103 ch RMS-bad but Gaussian
+2026-07-04 17:58:58 INFO    ------------------------------------------------------------
+2026-07-04 17:58:58 INFO      Unit p20/cube_3: ['dirty', 'image']
+2026-07-04 18:15:48 INFO        df = 26.123 kHz | n_ant = 58 (1598036468_sdp_l0-summary.json (ANT.NAME, 58 antennas)) | nfac = 1.20 (auto (robust=-0.5)) | flagfrac = 0.14 | theory(mid) = 1.3967 mJy/beam | 4783 ch | PBcor=False
+2026-07-04 18:15:48 INFO        [c3-dirty] median RMS = 4.6156 mJy | RMS/theory = 3.30x | 3sig N_HI(20) = 1.98e+20 | G/W/B = 0/0/4783
+2026-07-04 18:15:48 INFO          kurtosis: 97.8% Bad, 0.0% Warn | 0 ch non-Gaussian w/ RMS OK, 4680 ch bad on both, 103 ch RMS-bad but Gaussian
+2026-07-04 18:15:48 INFO        [c3-image] median RMS = 4.4241 mJy | RMS/theory = 3.17x | 3sig N_HI(20) = 1.90e+20 | G/W/B = 0/315/4468
+2026-07-04 18:15:48 INFO          kurtosis: 97.8% Bad, 0.0% Warn | 315 ch non-Gaussian w/ RMS OK, 4365 ch bad on both, 103 ch RMS-bad but Gaussian
+2026-07-04 18:15:53 INFO    ------------------------------------------------------------
+2026-07-04 18:15:53 INFO      Unit p28/cube_1: ['dirty', 'image']
+2026-07-04 18:32:38 INFO        df = 26.123 kHz | n_ant = 58 (1598036468_sdp_l0-summary.json (ANT.NAME, 58 antennas)) | nfac = 1.20 (auto (robust=-0.5)) | flagfrac = 0.13 | theory(mid) = 1.3914 mJy/beam | 4784 ch | PBcor=False
+2026-07-04 18:32:38 INFO        [c1-dirty] median RMS = 1.8631 mJy | RMS/theory = 1.34x | 3sig N_HI(20) = 7.86e+19 | G/W/B = 4538/139/107
+2026-07-04 18:32:38 INFO          kurtosis: 0.0% Bad, 0.8% Warn | 1 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 107 ch RMS-bad but Gaussian
+2026-07-04 18:32:38 INFO        [c1-image] median RMS = 1.8618 mJy | RMS/theory = 1.34x | 3sig N_HI(20) = 7.85e+19 | G/W/B = 4538/139/107
+2026-07-04 18:32:38 INFO          kurtosis: 0.0% Bad, 0.4% Warn | 1 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 107 ch RMS-bad but Gaussian
+2026-07-04 18:32:43 INFO    ------------------------------------------------------------
+2026-07-04 18:32:43 INFO      Unit p28/cube_2: ['dirty', 'image']
+2026-07-04 18:49:36 INFO        df = 26.123 kHz | n_ant = 58 (1598036468_sdp_l0-summary.json (ANT.NAME, 58 antennas)) | nfac = 1.20 (auto (robust=-0.5)) | flagfrac = 0.13 | theory(mid) = 1.3914 mJy/beam | 4784 ch | PBcor=False
+2026-07-04 18:49:36 INFO        [c2-dirty] median RMS = 1.8631 mJy | RMS/theory = 1.34x | 3sig N_HI(20) = 7.86e+19 | G/W/B = 4538/139/107
+2026-07-04 18:49:36 INFO          kurtosis: 0.0% Bad, 0.8% Warn | 1 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 107 ch RMS-bad but Gaussian
+2026-07-04 18:49:36 INFO        [c2-image] median RMS = 1.8288 mJy | RMS/theory = 1.31x | 3sig N_HI(20) = 7.71e+19 | G/W/B = 4545/129/110
+2026-07-04 18:49:36 INFO          kurtosis: 0.2% Bad, 10.3% Warn | 6 ch non-Gaussian w/ RMS OK, 3 ch bad on both, 107 ch RMS-bad but Gaussian
+2026-07-04 18:49:40 INFO    ------------------------------------------------------------
+2026-07-04 18:49:40 INFO      Unit p34/cube_1: ['dirty', 'image']
+2026-07-04 19:06:29 INFO        df = 26.123 kHz | n_ant = 58 (1598036468_sdp_l0-summary.json (ANT.NAME, 58 antennas)) | nfac = 1.20 (auto (robust=-0.5)) | flagfrac = 0.13 | theory(mid) = 1.3926 mJy/beam | 4783 ch | PBcor=False
+2026-07-04 19:06:29 INFO        [c1-dirty] median RMS = 5.7036 mJy | RMS/theory = 4.10x | 3sig N_HI(20) = 2.44e+20 | G/W/B = 0/0/4783
+2026-07-04 19:06:29 INFO          kurtosis: 97.8% Bad, 0.0% Warn | 0 ch non-Gaussian w/ RMS OK, 4680 ch bad on both, 103 ch RMS-bad but Gaussian
+2026-07-04 19:06:29 INFO        [c1-image] median RMS = 5.6349 mJy | RMS/theory = 4.05x | 3sig N_HI(20) = 2.41e+20 | G/W/B = 0/0/4783
+2026-07-04 19:06:29 INFO          kurtosis: 97.8% Bad, 0.0% Warn | 0 ch non-Gaussian w/ RMS OK, 4680 ch bad on both, 103 ch RMS-bad but Gaussian
+2026-07-04 19:06:34 INFO    ------------------------------------------------------------
+2026-07-04 19:06:34 INFO      Unit p34/cube_2: ['dirty', 'image']
+2026-07-04 19:23:25 INFO        df = 26.123 kHz | n_ant = 58 (1598036468_sdp_l0-summary.json (ANT.NAME, 58 antennas)) | nfac = 1.20 (auto (robust=-0.5)) | flagfrac = 0.13 | theory(mid) = 1.3926 mJy/beam | 4783 ch | PBcor=False
+2026-07-04 19:23:25 INFO        [c2-dirty] median RMS = 5.7036 mJy | RMS/theory = 4.10x | 3sig N_HI(20) = 2.44e+20 | G/W/B = 0/0/4783
+2026-07-04 19:23:25 INFO          kurtosis: 97.8% Bad, 0.0% Warn | 0 ch non-Gaussian w/ RMS OK, 4680 ch bad on both, 103 ch RMS-bad but Gaussian
+2026-07-04 19:23:25 INFO        [c2-image] median RMS = 5.4673 mJy | RMS/theory = 3.93x | 3sig N_HI(20) = 2.34e+20 | G/W/B = 0/0/4783
+2026-07-04 19:23:25 INFO          kurtosis: 97.8% Bad, 0.0% Warn | 0 ch non-Gaussian w/ RMS OK, 4680 ch bad on both, 103 ch RMS-bad but Gaussian
+2026-07-04 19:23:29 INFO    ------------------------------------------------------------
+2026-07-04 19:23:29 INFO      Unit p34/cube_3: ['dirty', 'image']
+2026-07-04 19:40:15 INFO        df = 26.123 kHz | n_ant = 58 (1598036468_sdp_l0-summary.json (ANT.NAME, 58 antennas)) | nfac = 1.20 (auto (robust=-0.5)) | flagfrac = 0.13 | theory(mid) = 1.3926 mJy/beam | 4783 ch | PBcor=False
+2026-07-04 19:40:15 INFO        [c3-dirty] median RMS = 5.7036 mJy | RMS/theory = 4.10x | 3sig N_HI(20) = 2.44e+20 | G/W/B = 0/0/4783
+2026-07-04 19:40:15 INFO          kurtosis: 97.8% Bad, 0.0% Warn | 0 ch non-Gaussian w/ RMS OK, 4680 ch bad on both, 103 ch RMS-bad but Gaussian
+2026-07-04 19:40:15 INFO        [c3-image] median RMS = 5.4521 mJy | RMS/theory = 3.91x | 3sig N_HI(20) = 2.33e+20 | G/W/B = 0/0/4783
+2026-07-04 19:40:15 INFO          kurtosis: 97.8% Bad, 0.0% Warn | 0 ch non-Gaussian w/ RMS OK, 4680 ch bad on both, 103 ch RMS-bad but Gaussian
+2026-07-04 19:40:20 INFO    ------------------------------------------------------------
+2026-07-04 19:40:20 INFO      Unit p40/cube_1: ['dirty', 'image']
+2026-07-04 19:57:10 INFO        df = 26.123 kHz | n_ant = 58 (1598036468_sdp_l0-summary.json (ANT.NAME, 58 antennas)) | nfac = 1.20 (auto (robust=-0.5)) | flagfrac = 0.13 | theory(mid) = 1.3929 mJy/beam | 4784 ch | PBcor=False
+2026-07-04 19:57:10 INFO        [c1-dirty] median RMS = 3.5077 mJy | RMS/theory = 2.52x | 3sig N_HI(20) = 1.49e+20 | G/W/B = 0/4568/216
+2026-07-04 19:57:10 INFO          kurtosis: 0.2% Bad, 93.1% Warn | 9 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 216 ch RMS-bad but Gaussian
+2026-07-04 19:57:10 INFO        [c1-image] median RMS = 3.5011 mJy | RMS/theory = 2.51x | 3sig N_HI(20) = 1.48e+20 | G/W/B = 0/4568/216
+2026-07-04 19:57:10 INFO          kurtosis: 0.0% Bad, 92.3% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 216 ch RMS-bad but Gaussian
+2026-07-04 19:57:14 INFO    ------------------------------------------------------------
+2026-07-04 19:57:14 INFO      Unit p40/cube_2: ['dirty', 'image']
+2026-07-04 20:14:25 INFO        df = 26.123 kHz | n_ant = 58 (1598036468_sdp_l0-summary.json (ANT.NAME, 58 antennas)) | nfac = 1.20 (auto (robust=-0.5)) | flagfrac = 0.13 | theory(mid) = 1.3929 mJy/beam | 4784 ch | PBcor=False
+2026-07-04 20:14:25 INFO        [c2-dirty] median RMS = 3.5077 mJy | RMS/theory = 2.52x | 3sig N_HI(20) = 1.49e+20 | G/W/B = 0/4568/216
+2026-07-04 20:14:25 INFO          kurtosis: 0.2% Bad, 93.1% Warn | 9 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 216 ch RMS-bad but Gaussian
+2026-07-04 20:14:25 INFO        [c2-image] median RMS = 3.4364 mJy | RMS/theory = 2.47x | 3sig N_HI(20) = 1.46e+20 | G/W/B = 0/4573/211
+2026-07-04 20:14:25 INFO          kurtosis: 15.9% Bad, 80.2% Warn | 762 ch non-Gaussian w/ RMS OK, 1 ch bad on both, 210 ch RMS-bad but Gaussian
+2026-07-04 20:14:32 INFO      Per-channel CSV -> qa_output/1598036468_sdp_l0_channel_qa.csv
+2026-07-04 20:14:32 INFO      Band summary CSV -> qa_output/1598036468_sdp_l0_band_summary.csv
+2026-07-04 20:14:32 INFO      Checklist CSV -> qa_output/1598036468_sdp_l0_checklist.csv
+2026-07-04 20:14:33 INFO      HTML report -> qa_output/1598036468_sdp_l0_qa_report.html (88.9 MB)
+2026-07-04 20:18:18 INFO      PNGs -> qa_output/pngs/1598036468_sdp_l0 (72 files)
+2026-07-04 20:18:18 INFO    ======================================================================
+2026-07-04 20:18:18 INFO    SESSION 2/4 : /idia/projects/uct-mega-hi/G23/1609151470_sdp_l0/caracal
+2026-07-04 20:18:18 INFO    ======================================================================
+2026-07-04 20:18:18 INFO    Session 1609151470_sdp_l0: 12 unit(s) across 6 pointing(s)
+  p22/cube_1       [dirty, image]
+  p22/cube_2       [dirty, image]
+  p23/cube_1       [dirty, image]
+  p23/cube_2       [dirty, image]
+  p24/cube_1       [dirty, image]
+  p24/cube_2       [dirty, image]
+  p25/cube_1       [dirty, image]
+  p25/cube_2       [dirty, image]
+  p26/cube_1       [dirty, image]
+  p26/cube_2       [dirty, image]
+  p27/cube_1       [dirty, image]
+  p27/cube_2       [dirty, image]
+2026-07-04 20:18:19 INFO      Flag reports: 24 JSON(s) via 'output_hi_1gc/diagnostic_plots/*-flagging-summary-*.json'
+2026-07-04 20:18:19 INFO      Flagged fraction [auto (per-pointing target-summary)]: p21=0.20, p22=0.20, p23=0.20, p24=0.20, p25=0.20, p26=0.21, p27=0.30 (default 0.20)
+2026-07-04 20:18:19 INFO      N_ant [1609151470_sdp_l0-summary.json (ANT.NAME, 62 antennas)] = 62
+2026-07-04 20:18:19 INFO    ------------------------------------------------------------
+2026-07-04 20:18:19 INFO      Unit p22/cube_1: ['dirty', 'image']
+2026-07-04 20:35:16 INFO        df = 26.125 kHz | n_ant = 62 (1609151470_sdp_l0-summary.json (ANT.NAME, 62 antennas)) | nfac = 1.20 (auto (robust=-0.5)) | flagfrac = 0.20 | theory(mid) = 1.3576 mJy/beam | 4783 ch | PBcor=False
+2026-07-04 20:35:16 INFO        [c1-dirty] median RMS = 1.9951 mJy | RMS/theory = 1.47x | 3sig N_HI(20) = 8.12e+19 | G/W/B = 2258/2400/125
+2026-07-04 20:35:16 INFO          kurtosis: 11.1% Bad, 15.0% Warn | 531 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 125 ch RMS-bad but Gaussian
+2026-07-04 20:35:16 INFO        [c1-image] median RMS = 1.9951 mJy | RMS/theory = 1.47x | 3sig N_HI(20) = 8.12e+19 | G/W/B = 2275/2383/125
+2026-07-04 20:35:16 INFO          kurtosis: 11.9% Bad, 14.1% Warn | 571 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 125 ch RMS-bad but Gaussian
+2026-07-04 20:35:21 INFO    ------------------------------------------------------------
+2026-07-04 20:35:21 INFO      Unit p22/cube_2: ['dirty', 'image']
+2026-07-04 20:52:17 INFO        df = 26.125 kHz | n_ant = 62 (1609151470_sdp_l0-summary.json (ANT.NAME, 62 antennas)) | nfac = 1.20 (auto (robust=-0.5)) | flagfrac = 0.20 | theory(mid) = 1.3576 mJy/beam | 4783 ch | PBcor=False
+2026-07-04 20:52:17 INFO        [c2-dirty] median RMS = 1.9951 mJy | RMS/theory = 1.47x | 3sig N_HI(20) = 8.12e+19 | G/W/B = 2258/2400/125
+2026-07-04 20:52:17 INFO          kurtosis: 11.1% Bad, 15.0% Warn | 531 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 125 ch RMS-bad but Gaussian
+2026-07-04 20:52:17 INFO        [c2-image] median RMS = 1.9826 mJy | RMS/theory = 1.46x | 3sig N_HI(20) = 7.99e+19 | G/W/B = 3450/1208/125
+2026-07-04 20:52:17 INFO          kurtosis: 18.2% Bad, 18.4% Warn | 868 ch non-Gaussian w/ RMS OK, 2 ch bad on both, 123 ch RMS-bad but Gaussian
+2026-07-04 20:52:22 INFO    ------------------------------------------------------------
+2026-07-04 20:52:22 INFO      Unit p23/cube_1: ['dirty', 'image']
+2026-07-04 21:09:13 INFO        df = 26.125 kHz | n_ant = 62 (1609151470_sdp_l0-summary.json (ANT.NAME, 62 antennas)) | nfac = 1.20 (auto (robust=-0.5)) | flagfrac = 0.20 | theory(mid) = 1.3583 mJy/beam | 4783 ch | PBcor=False
+2026-07-04 21:09:13 INFO        [c1-dirty] median RMS = 2.5530 mJy | RMS/theory = 1.88x | 3sig N_HI(20) = 1.02e+20 | G/W/B = 0/4624/159
+2026-07-04 21:09:13 INFO          kurtosis: 1.6% Bad, 9.3% Warn | 76 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 159 ch RMS-bad but Gaussian
+2026-07-04 21:09:13 INFO        [c1-image] median RMS = 2.5530 mJy | RMS/theory = 1.88x | 3sig N_HI(20) = 1.02e+20 | G/W/B = 0/4624/159
+2026-07-04 21:09:13 INFO          kurtosis: 2.3% Bad, 8.5% Warn | 112 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 159 ch RMS-bad but Gaussian
+2026-07-04 21:09:18 INFO    ------------------------------------------------------------
+2026-07-04 21:09:18 INFO      Unit p23/cube_2: ['dirty', 'image']
+2026-07-04 21:26:04 INFO        df = 26.125 kHz | n_ant = 62 (1609151470_sdp_l0-summary.json (ANT.NAME, 62 antennas)) | nfac = 1.20 (auto (robust=-0.5)) | flagfrac = 0.20 | theory(mid) = 1.3583 mJy/beam | 4783 ch | PBcor=False
+2026-07-04 21:26:04 INFO        [c2-dirty] median RMS = 2.5530 mJy | RMS/theory = 1.88x | 3sig N_HI(20) = 1.02e+20 | G/W/B = 0/4624/159
+2026-07-04 21:26:04 INFO          kurtosis: 1.6% Bad, 9.3% Warn | 76 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 159 ch RMS-bad but Gaussian
+2026-07-04 21:26:04 INFO        [c2-image] median RMS = 2.5339 mJy | RMS/theory = 1.87x | 3sig N_HI(20) = 1.02e+20 | G/W/B = 0/4629/154
+2026-07-04 21:26:04 INFO          kurtosis: 4.3% Bad, 10.3% Warn | 208 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 154 ch RMS-bad but Gaussian
+2026-07-04 21:26:09 INFO    ------------------------------------------------------------
+2026-07-04 21:26:09 INFO      Unit p24/cube_1: ['dirty', 'image']
+2026-07-04 21:42:45 INFO        df = 26.125 kHz | n_ant = 62 (1609151470_sdp_l0-summary.json (ANT.NAME, 62 antennas)) | nfac = 1.20 (auto (robust=-0.5)) | flagfrac = 0.20 | theory(mid) = 1.3586 mJy/beam | 4783 ch | PBcor=False
+2026-07-04 21:42:45 INFO        [c1-dirty] median RMS = 2.7005 mJy | RMS/theory = 1.99x | 3sig N_HI(20) = 1.08e+20 | G/W/B = 0/4591/192
+2026-07-04 21:42:45 INFO          kurtosis: 0.0% Bad, 0.0% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 192 ch RMS-bad but Gaussian
+2026-07-04 21:42:45 INFO        [c1-image] median RMS = 2.7005 mJy | RMS/theory = 1.99x | 3sig N_HI(20) = 1.08e+20 | G/W/B = 0/4591/192
+2026-07-04 21:42:45 INFO          kurtosis: 0.0% Bad, 0.0% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 192 ch RMS-bad but Gaussian
+2026-07-04 21:42:49 INFO    ------------------------------------------------------------
+2026-07-04 21:42:49 INFO      Unit p24/cube_2: ['dirty', 'image']
+2026-07-04 21:59:25 INFO        df = 26.125 kHz | n_ant = 62 (1609151470_sdp_l0-summary.json (ANT.NAME, 62 antennas)) | nfac = 1.20 (auto (robust=-0.5)) | flagfrac = 0.20 | theory(mid) = 1.3586 mJy/beam | 4783 ch | PBcor=False
+2026-07-04 21:59:25 INFO        [c2-dirty] median RMS = 2.7005 mJy | RMS/theory = 1.99x | 3sig N_HI(20) = 1.08e+20 | G/W/B = 0/4591/192
+2026-07-04 21:59:25 INFO          kurtosis: 0.0% Bad, 0.0% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 192 ch RMS-bad but Gaussian
+2026-07-04 21:59:25 INFO        [c2-image] median RMS = 2.6791 mJy | RMS/theory = 1.97x | 3sig N_HI(20) = 1.07e+20 | G/W/B = 0/4591/192
+2026-07-04 21:59:25 INFO          kurtosis: 0.0% Bad, 0.0% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 192 ch RMS-bad but Gaussian
+2026-07-04 21:59:30 INFO    ------------------------------------------------------------
+2026-07-04 21:59:30 INFO      Unit p25/cube_1: ['dirty', 'image']
+2026-07-04 22:16:21 INFO        df = 26.125 kHz | n_ant = 62 (1609151470_sdp_l0-summary.json (ANT.NAME, 62 antennas)) | nfac = 1.20 (auto (robust=-0.5)) | flagfrac = 0.20 | theory(mid) = 1.3593 mJy/beam | 4783 ch | PBcor=False
+2026-07-04 22:16:21 INFO        [c1-dirty] median RMS = 1.9182 mJy | RMS/theory = 1.41x | 3sig N_HI(20) = 7.64e+19 | G/W/B = 4469/192/122
+2026-07-04 22:16:21 INFO          kurtosis: 0.0% Bad, 0.0% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 122 ch RMS-bad but Gaussian
+2026-07-04 22:16:21 INFO        [c1-image] median RMS = 1.9182 mJy | RMS/theory = 1.41x | 3sig N_HI(20) = 7.64e+19 | G/W/B = 4469/192/122
+2026-07-04 22:16:21 INFO          kurtosis: 0.0% Bad, 0.0% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 122 ch RMS-bad but Gaussian
+2026-07-04 22:16:26 INFO    ------------------------------------------------------------
+2026-07-04 22:16:26 INFO      Unit p25/cube_2: ['dirty', 'image']
+2026-07-04 22:33:26 INFO        df = 26.125 kHz | n_ant = 62 (1609151470_sdp_l0-summary.json (ANT.NAME, 62 antennas)) | nfac = 1.20 (auto (robust=-0.5)) | flagfrac = 0.20 | theory(mid) = 1.3593 mJy/beam | 4783 ch | PBcor=False
+2026-07-04 22:33:26 INFO        [c2-dirty] median RMS = 1.9182 mJy | RMS/theory = 1.41x | 3sig N_HI(20) = 7.64e+19 | G/W/B = 4469/192/122
+2026-07-04 22:33:26 INFO          kurtosis: 0.0% Bad, 0.0% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 122 ch RMS-bad but Gaussian
+2026-07-04 22:33:26 INFO        [c2-image] median RMS = 1.8999 mJy | RMS/theory = 1.40x | 3sig N_HI(20) = 7.57e+19 | G/W/B = 4523/140/120
+2026-07-04 22:33:26 INFO          kurtosis: 0.1% Bad, 0.1% Warn | 4 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 120 ch RMS-bad but Gaussian
+2026-07-04 22:33:31 INFO    ------------------------------------------------------------
+2026-07-04 22:33:31 INFO      Unit p26/cube_1: ['dirty', 'image']
+2026-07-04 22:50:14 INFO        df = 26.125 kHz | n_ant = 62 (1609151470_sdp_l0-summary.json (ANT.NAME, 62 antennas)) | nfac = 1.20 (auto (robust=-0.5)) | flagfrac = 0.21 | theory(mid) = 1.3627 mJy/beam | 4783 ch | PBcor=False
+2026-07-04 22:50:14 INFO        [c1-dirty] median RMS = 3.6608 mJy | RMS/theory = 2.69x | 3sig N_HI(20) = 1.46e+20 | G/W/B = 0/4570/213
+2026-07-04 22:50:14 INFO          kurtosis: 0.0% Bad, 0.0% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 213 ch RMS-bad but Gaussian
+2026-07-04 22:50:14 INFO        [c1-image] median RMS = 3.6608 mJy | RMS/theory = 2.69x | 3sig N_HI(20) = 1.46e+20 | G/W/B = 0/4570/213
+2026-07-04 22:50:14 INFO          kurtosis: 0.0% Bad, 0.0% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 213 ch RMS-bad but Gaussian
+2026-07-04 22:50:19 INFO    ------------------------------------------------------------
+2026-07-04 22:50:19 INFO      Unit p26/cube_2: ['dirty', 'image']
+2026-07-04 23:07:12 INFO        df = 26.125 kHz | n_ant = 62 (1609151470_sdp_l0-summary.json (ANT.NAME, 62 antennas)) | nfac = 1.20 (auto (robust=-0.5)) | flagfrac = 0.21 | theory(mid) = 1.3627 mJy/beam | 4783 ch | PBcor=False
+2026-07-04 23:07:12 INFO        [c2-dirty] median RMS = 3.6608 mJy | RMS/theory = 2.69x | 3sig N_HI(20) = 1.46e+20 | G/W/B = 0/4570/213
+2026-07-04 23:07:12 INFO          kurtosis: 0.0% Bad, 0.0% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 213 ch RMS-bad but Gaussian
+2026-07-04 23:07:12 INFO        [c2-image] median RMS = 3.6263 mJy | RMS/theory = 2.66x | 3sig N_HI(20) = 1.45e+20 | G/W/B = 0/4571/212
+2026-07-04 23:07:12 INFO          kurtosis: 0.0% Bad, 0.1% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 212 ch RMS-bad but Gaussian
+2026-07-04 23:07:17 INFO    ------------------------------------------------------------
+2026-07-04 23:07:17 INFO      Unit p27/cube_1: ['dirty', 'image']
+2026-07-04 23:24:07 INFO        df = 26.125 kHz | n_ant = 62 (1609151470_sdp_l0-summary.json (ANT.NAME, 62 antennas)) | nfac = 1.20 (auto (robust=-0.5)) | flagfrac = 0.30 | theory(mid) = 1.4501 mJy/beam | 4783 ch | PBcor=False
+2026-07-04 23:24:07 INFO        [c1-dirty] median RMS = 7.8205 mJy | RMS/theory = 5.39x | 3sig N_HI(20) = 3.04e+20 | G/W/B = 0/0/4783
+2026-07-04 23:24:07 INFO          kurtosis: 0.0% Bad, 0.8% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 4783 ch RMS-bad but Gaussian
+2026-07-04 23:24:07 INFO        [c1-image] median RMS = 7.8205 mJy | RMS/theory = 5.39x | 3sig N_HI(20) = 3.04e+20 | G/W/B = 0/0/4783
+2026-07-04 23:24:07 INFO          kurtosis: 0.0% Bad, 0.8% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 4783 ch RMS-bad but Gaussian
+2026-07-04 23:24:12 INFO    ------------------------------------------------------------
+2026-07-04 23:24:12 INFO      Unit p27/cube_2: ['dirty', 'image']
+2026-07-04 23:41:01 INFO        df = 26.125 kHz | n_ant = 62 (1609151470_sdp_l0-summary.json (ANT.NAME, 62 antennas)) | nfac = 1.20 (auto (robust=-0.5)) | flagfrac = 0.30 | theory(mid) = 1.4501 mJy/beam | 4783 ch | PBcor=False
+2026-07-04 23:41:01 INFO        [c2-dirty] median RMS = 7.8205 mJy | RMS/theory = 5.39x | 3sig N_HI(20) = 3.04e+20 | G/W/B = 0/0/4783
+2026-07-04 23:41:01 INFO          kurtosis: 0.0% Bad, 0.8% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 4783 ch RMS-bad but Gaussian
+2026-07-04 23:41:01 INFO        [c2-image] median RMS = 7.7157 mJy | RMS/theory = 5.32x | 3sig N_HI(20) = 3.00e+20 | G/W/B = 0/0/4783
+2026-07-04 23:41:01 INFO          kurtosis: 0.1% Bad, 8.7% Warn | 0 ch non-Gaussian w/ RMS OK, 6 ch bad on both, 4777 ch RMS-bad but Gaussian
+2026-07-04 23:41:07 INFO      Per-channel CSV -> qa_output/1609151470_sdp_l0_channel_qa.csv
+2026-07-04 23:41:07 INFO      Band summary CSV -> qa_output/1609151470_sdp_l0_band_summary.csv
+2026-07-04 23:41:07 INFO      Checklist CSV -> qa_output/1609151470_sdp_l0_checklist.csv
+2026-07-04 23:41:08 INFO      HTML report -> qa_output/1609151470_sdp_l0_qa_report.html (87.6 MB)
+2026-07-04 23:44:59 INFO      PNGs -> qa_output/pngs/1609151470_sdp_l0 (72 files)
+2026-07-04 23:44:59 INFO    ======================================================================
+2026-07-04 23:44:59 INFO    SESSION 3/4 : /idia/projects/uct-mega-hi/G23/1610184417_sdp_l0/caracal
+2026-07-04 23:44:59 INFO    ======================================================================
+2026-07-04 23:44:59 INFO    Session 1610184417_sdp_l0: 12 unit(s) across 6 pointing(s)
+  p56/cube_1       [dirty, image]
+  p56/cube_2       [dirty, image]
+  p57/cube_1       [dirty, image]
+  p57/cube_2       [dirty, image]
+  p58/cube_1       [dirty, image]
+  p58/cube_2       [dirty, image]
+  p60/cube_1       [dirty, image]
+  p60/cube_2       [dirty, image]
+  p61/cube_1       [dirty, image]
+  p61/cube_2       [dirty, image]
+  p62/cube_1       [dirty, image]
+  p62/cube_2       [dirty, image]
+2026-07-04 23:45:00 INFO      Flag reports: 24 JSON(s) via 'output_hi_1gc/diagnostic_plots/*-flagging-summary-*.json'
+2026-07-04 23:45:00 INFO      Flagged fraction [auto (per-pointing target-summary)]: p56=0.12, p57=0.11, p58=0.11, p59=0.12, p60=0.14, p61=0.11, p62=0.11 (default 0.11)
+2026-07-04 23:45:00 INFO      N_ant [1610184417_sdp_l0-summary.json (ANT.NAME, 63 antennas)] = 63
+2026-07-04 23:45:00 INFO    ------------------------------------------------------------
+2026-07-04 23:45:00 INFO      Unit p56/cube_1: ['dirty', 'image']
+2026-07-05 00:01:46 INFO        df = 26.125 kHz | n_ant = 63 (1610184417_sdp_l0-summary.json (ANT.NAME, 63 antennas)) | nfac = 1.20 (auto (robust=-0.5)) | flagfrac = 0.12 | theory(mid) = 1.2691 mJy/beam | 4783 ch | PBcor=False
+2026-07-05 00:01:46 INFO        [c1-dirty] median RMS = 2.2129 mJy | RMS/theory = 1.74x | 3sig N_HI(20) = 9.70e+19 | G/W/B = 0/4652/131
+2026-07-05 00:01:46 INFO          kurtosis: 0.0% Bad, 0.0% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 131 ch RMS-bad but Gaussian
+2026-07-05 00:01:46 INFO        [c1-image] median RMS = 2.2129 mJy | RMS/theory = 1.74x | 3sig N_HI(20) = 9.70e+19 | G/W/B = 0/4652/131
+2026-07-05 00:01:46 INFO          kurtosis: 0.0% Bad, 0.0% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 131 ch RMS-bad but Gaussian
+2026-07-05 00:01:51 INFO    ------------------------------------------------------------
+2026-07-05 00:01:51 INFO      Unit p56/cube_2: ['dirty', 'image']
+2026-07-05 00:18:42 INFO        df = 26.125 kHz | n_ant = 63 (1610184417_sdp_l0-summary.json (ANT.NAME, 63 antennas)) | nfac = 1.20 (auto (robust=-0.5)) | flagfrac = 0.12 | theory(mid) = 1.2691 mJy/beam | 4783 ch | PBcor=False
+2026-07-05 00:18:42 INFO        [c2-dirty] median RMS = 2.2129 mJy | RMS/theory = 1.74x | 3sig N_HI(20) = 9.70e+19 | G/W/B = 0/4652/131
+2026-07-05 00:18:42 INFO          kurtosis: 0.0% Bad, 0.0% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 131 ch RMS-bad but Gaussian
+2026-07-05 00:18:42 INFO        [c2-image] median RMS = 2.1993 mJy | RMS/theory = 1.73x | 3sig N_HI(20) = 9.64e+19 | G/W/B = 0/4651/132
+2026-07-05 00:18:42 INFO          kurtosis: 0.0% Bad, 0.0% Warn | 0 ch non-Gaussian w/ RMS OK, 1 ch bad on both, 131 ch RMS-bad but Gaussian
+2026-07-05 00:18:47 INFO    ------------------------------------------------------------
+2026-07-05 00:18:47 INFO      Unit p57/cube_1: ['dirty', 'image']
+2026-07-05 00:35:34 INFO        df = 26.125 kHz | n_ant = 63 (1610184417_sdp_l0-summary.json (ANT.NAME, 63 antennas)) | nfac = 1.20 (auto (robust=-0.5)) | flagfrac = 0.11 | theory(mid) = 1.2676 mJy/beam | 4783 ch | PBcor=False
+2026-07-05 00:35:34 INFO        [c1-dirty] median RMS = 1.7783 mJy | RMS/theory = 1.40x | 3sig N_HI(20) = 7.82e+19 | G/W/B = 4530/144/109
+2026-07-05 00:35:34 INFO          kurtosis: 81.3% Bad, 15.1% Warn | 3888 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 109 ch RMS-bad but Gaussian
+2026-07-05 00:35:34 INFO        [c1-image] median RMS = 1.7693 mJy | RMS/theory = 1.40x | 3sig N_HI(20) = 7.78e+19 | G/W/B = 4531/143/109
+2026-07-05 00:35:34 INFO          kurtosis: 72.1% Bad, 24.2% Warn | 3448 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 109 ch RMS-bad but Gaussian
+2026-07-05 00:35:39 INFO    ------------------------------------------------------------
+2026-07-05 00:35:39 INFO      Unit p57/cube_2: ['dirty', 'image']
+2026-07-05 00:52:22 INFO        df = 26.125 kHz | n_ant = 63 (1610184417_sdp_l0-summary.json (ANT.NAME, 63 antennas)) | nfac = 1.20 (auto (robust=-0.5)) | flagfrac = 0.11 | theory(mid) = 1.2676 mJy/beam | 4783 ch | PBcor=False
+2026-07-05 00:52:22 INFO        [c2-dirty] median RMS = 1.7783 mJy | RMS/theory = 1.40x | 3sig N_HI(20) = 7.82e+19 | G/W/B = 4530/144/109
+2026-07-05 00:52:22 INFO          kurtosis: 81.3% Bad, 15.1% Warn | 3888 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 109 ch RMS-bad but Gaussian
+2026-07-05 00:52:22 INFO        [c2-image] median RMS = 1.7268 mJy | RMS/theory = 1.36x | 3sig N_HI(20) = 7.59e+19 | G/W/B = 4541/122/120
+2026-07-05 00:52:22 INFO          kurtosis: 94.5% Bad, 2.3% Warn | 4507 ch non-Gaussian w/ RMS OK, 14 ch bad on both, 106 ch RMS-bad but Gaussian
+2026-07-05 00:52:27 INFO    ------------------------------------------------------------
+2026-07-05 00:52:27 INFO      Unit p58/cube_1: ['dirty', 'image']
+2026-07-05 01:09:13 INFO        df = 26.125 kHz | n_ant = 63 (1610184417_sdp_l0-summary.json (ANT.NAME, 63 antennas)) | nfac = 1.20 (auto (robust=-0.5)) | flagfrac = 0.11 | theory(mid) = 1.2682 mJy/beam | 4783 ch | PBcor=False
+2026-07-05 01:09:13 INFO        [c1-dirty] median RMS = 1.8876 mJy | RMS/theory = 1.49x | 3sig N_HI(20) = 8.54e+19 | G/W/B = 979/3695/109
+2026-07-05 01:09:13 INFO          kurtosis: 0.0% Bad, 0.0% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 109 ch RMS-bad but Gaussian
+2026-07-05 01:09:13 INFO        [c1-image] median RMS = 1.8876 mJy | RMS/theory = 1.49x | 3sig N_HI(20) = 8.54e+19 | G/W/B = 979/3695/109
+2026-07-05 01:09:13 INFO          kurtosis: 0.0% Bad, 0.0% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 109 ch RMS-bad but Gaussian
+2026-07-05 01:09:19 INFO    ------------------------------------------------------------
+2026-07-05 01:09:19 INFO      Unit p58/cube_2: ['dirty', 'image']
+2026-07-05 01:26:01 INFO        df = 26.125 kHz | n_ant = 63 (1610184417_sdp_l0-summary.json (ANT.NAME, 63 antennas)) | nfac = 1.20 (auto (robust=-0.5)) | flagfrac = 0.11 | theory(mid) = 1.2682 mJy/beam | 4783 ch | PBcor=False
+2026-07-05 01:26:01 INFO        [c2-dirty] median RMS = 1.8876 mJy | RMS/theory = 1.49x | 3sig N_HI(20) = 8.54e+19 | G/W/B = 979/3695/109
+2026-07-05 01:26:01 INFO          kurtosis: 0.0% Bad, 0.0% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 109 ch RMS-bad but Gaussian
+2026-07-05 01:26:01 INFO        [c2-image] median RMS = 1.8832 mJy | RMS/theory = 1.48x | 3sig N_HI(20) = 8.50e+19 | G/W/B = 1236/3439/108
+2026-07-05 01:26:01 INFO          kurtosis: 0.1% Bad, 0.1% Warn | 2 ch non-Gaussian w/ RMS OK, 2 ch bad on both, 106 ch RMS-bad but Gaussian
+2026-07-05 01:26:06 INFO    ------------------------------------------------------------
+2026-07-05 01:26:06 INFO      Unit p60/cube_1: ['dirty', 'image']
+2026-07-05 01:43:01 INFO        df = 26.125 kHz | n_ant = 63 (1610184417_sdp_l0-summary.json (ANT.NAME, 63 antennas)) | nfac = 1.20 (auto (robust=-0.5)) | flagfrac = 0.14 | theory(mid) = 1.2879 mJy/beam | 4782 ch | PBcor=False
+2026-07-05 01:43:02 INFO        [c1-dirty] median RMS = 2.1637 mJy | RMS/theory = 1.68x | 3sig N_HI(20) = 9.50e+19 | G/W/B = 0/4646/136
+2026-07-05 01:43:02 INFO          kurtosis: 10.1% Bad, 33.9% Warn | 482 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 136 ch RMS-bad but Gaussian
+2026-07-05 01:43:02 INFO        [c1-image] median RMS = 2.1627 mJy | RMS/theory = 1.68x | 3sig N_HI(20) = 9.49e+19 | G/W/B = 0/4646/136
+2026-07-05 01:43:02 INFO          kurtosis: 9.8% Bad, 31.6% Warn | 468 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 136 ch RMS-bad but Gaussian
+2026-07-05 01:43:07 INFO    ------------------------------------------------------------
+2026-07-05 01:43:07 INFO      Unit p60/cube_2: ['dirty', 'image']
+2026-07-05 02:00:00 INFO        df = 26.125 kHz | n_ant = 63 (1610184417_sdp_l0-summary.json (ANT.NAME, 63 antennas)) | nfac = 1.20 (auto (robust=-0.5)) | flagfrac = 0.14 | theory(mid) = 1.2879 mJy/beam | 4782 ch | PBcor=False
+2026-07-05 02:00:00 INFO        [c2-dirty] median RMS = 2.1637 mJy | RMS/theory = 1.68x | 3sig N_HI(20) = 9.50e+19 | G/W/B = 0/4646/136
+2026-07-05 02:00:00 INFO          kurtosis: 10.1% Bad, 33.9% Warn | 482 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 136 ch RMS-bad but Gaussian
+2026-07-05 02:00:00 INFO        [c2-image] median RMS = 2.1218 mJy | RMS/theory = 1.65x | 3sig N_HI(20) = 9.31e+19 | G/W/B = 0/4645/137
+2026-07-05 02:00:00 INFO          kurtosis: 17.0% Bad, 59.1% Warn | 814 ch non-Gaussian w/ RMS OK, 1 ch bad on both, 136 ch RMS-bad but Gaussian
+2026-07-05 02:00:05 INFO    ------------------------------------------------------------
+2026-07-05 02:00:05 INFO      Unit p61/cube_1: ['dirty', 'image']
+2026-07-05 02:17:08 INFO        df = 26.125 kHz | n_ant = 63 (1610184417_sdp_l0-summary.json (ANT.NAME, 63 antennas)) | nfac = 1.20 (auto (robust=-0.5)) | flagfrac = 0.11 | theory(mid) = 1.2686 mJy/beam | 4782 ch | PBcor=False
+2026-07-05 02:17:08 INFO        [c1-dirty] median RMS = 2.2338 mJy | RMS/theory = 1.76x | 3sig N_HI(20) = 9.82e+19 | G/W/B = 0/4658/124
+2026-07-05 02:17:08 INFO          kurtosis: 0.0% Bad, 0.3% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 124 ch RMS-bad but Gaussian
+2026-07-05 02:17:08 INFO        [c1-image] median RMS = 2.2338 mJy | RMS/theory = 1.76x | 3sig N_HI(20) = 9.82e+19 | G/W/B = 0/4658/124
+2026-07-05 02:17:08 INFO          kurtosis: 0.0% Bad, 0.3% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 124 ch RMS-bad but Gaussian
+2026-07-05 02:17:14 INFO    ------------------------------------------------------------
+2026-07-05 02:17:14 INFO      Unit p61/cube_2: ['dirty', 'image']
+2026-07-05 02:34:07 INFO        df = 26.125 kHz | n_ant = 63 (1610184417_sdp_l0-summary.json (ANT.NAME, 63 antennas)) | nfac = 1.20 (auto (robust=-0.5)) | flagfrac = 0.11 | theory(mid) = 1.2686 mJy/beam | 4782 ch | PBcor=False
+2026-07-05 02:34:07 INFO        [c2-dirty] median RMS = 2.2338 mJy | RMS/theory = 1.76x | 3sig N_HI(20) = 9.82e+19 | G/W/B = 0/4658/124
+2026-07-05 02:34:07 INFO          kurtosis: 0.0% Bad, 0.3% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 124 ch RMS-bad but Gaussian
+2026-07-05 02:34:07 INFO        [c2-image] median RMS = 2.2137 mJy | RMS/theory = 1.74x | 3sig N_HI(20) = 9.73e+19 | G/W/B = 0/4660/122
+2026-07-05 02:34:07 INFO          kurtosis: 0.0% Bad, 1.9% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 122 ch RMS-bad but Gaussian
+2026-07-05 02:34:12 INFO    ------------------------------------------------------------
+2026-07-05 02:34:12 INFO      Unit p62/cube_1: ['dirty', 'image']
+2026-07-05 02:50:59 INFO        df = 26.125 kHz | n_ant = 63 (1610184417_sdp_l0-summary.json (ANT.NAME, 63 antennas)) | nfac = 1.20 (auto (robust=-0.5)) | flagfrac = 0.11 | theory(mid) = 1.2677 mJy/beam | 4782 ch | PBcor=False
+2026-07-05 02:50:59 INFO        [c1-dirty] median RMS = 1.7905 mJy | RMS/theory = 1.41x | 3sig N_HI(20) = 7.90e+19 | G/W/B = 4530/149/103
+2026-07-05 02:50:59 INFO          kurtosis: 0.0% Bad, 0.4% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 103 ch RMS-bad but Gaussian
+2026-07-05 02:50:59 INFO        [c1-image] median RMS = 1.7904 mJy | RMS/theory = 1.41x | 3sig N_HI(20) = 7.90e+19 | G/W/B = 4530/149/103
+2026-07-05 02:50:59 INFO          kurtosis: 0.0% Bad, 0.5% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 103 ch RMS-bad but Gaussian
+2026-07-05 02:51:04 INFO    ------------------------------------------------------------
+2026-07-05 02:51:04 INFO      Unit p62/cube_2: ['dirty', 'image']
+2026-07-05 03:07:54 INFO        df = 26.125 kHz | n_ant = 63 (1610184417_sdp_l0-summary.json (ANT.NAME, 63 antennas)) | nfac = 1.20 (auto (robust=-0.5)) | flagfrac = 0.11 | theory(mid) = 1.2677 mJy/beam | 4782 ch | PBcor=False
+2026-07-05 03:07:54 INFO        [c2-dirty] median RMS = 1.7905 mJy | RMS/theory = 1.41x | 3sig N_HI(20) = 7.90e+19 | G/W/B = 4530/149/103
+2026-07-05 03:07:54 INFO          kurtosis: 0.0% Bad, 0.4% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 103 ch RMS-bad but Gaussian
+2026-07-05 03:07:54 INFO        [c2-image] median RMS = 1.7763 mJy | RMS/theory = 1.40x | 3sig N_HI(20) = 7.83e+19 | G/W/B = 4534/145/103
+2026-07-05 03:07:54 INFO          kurtosis: 0.0% Bad, 1.6% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 103 ch RMS-bad but Gaussian
+2026-07-05 03:08:01 INFO      Per-channel CSV -> qa_output/1610184417_sdp_l0_channel_qa.csv
+2026-07-05 03:08:01 INFO      Band summary CSV -> qa_output/1610184417_sdp_l0_band_summary.csv
+2026-07-05 03:08:01 INFO      Checklist CSV -> qa_output/1610184417_sdp_l0_checklist.csv
+2026-07-05 03:08:02 INFO      HTML report -> qa_output/1610184417_sdp_l0_qa_report.html (87.6 MB)
+2026-07-05 03:11:42 INFO      PNGs -> qa_output/pngs/1610184417_sdp_l0 (72 files)
+2026-07-05 03:11:42 INFO    ======================================================================
+2026-07-05 03:11:42 INFO    SESSION 4/4 : /idia/projects/uct-mega-hi/G23/1610268336_sdp_l0/caracal
+2026-07-05 03:11:42 INFO    ======================================================================
+2026-07-05 03:11:42 INFO    Session 1610268336_sdp_l0: 14 unit(s) across 7 pointing(s)
+  p63/cube_1       [dirty, image]
+  p63/cube_2       [dirty, image]
+  p64/cube_1       [dirty, image]
+  p64/cube_2       [dirty, image]
+  p65/cube_1       [dirty, image]
+  p65/cube_2       [dirty, image]
+  p66/cube_1       [dirty, image]
+  p66/cube_2       [dirty, image]
+  p67/cube_1       [dirty, image]
+  p67/cube_2       [dirty, image]
+  p68/cube_1       [dirty, image]
+  p68/cube_2       [dirty, image]
+  p69/cube_1       [dirty, image]
+  p69/cube_2       [dirty, image]
+2026-07-05 03:11:43 INFO      Flag reports: 24 JSON(s) via 'output_hi_1gc/diagnostic_plots/*-flagging-summary-*.json'
+2026-07-05 03:11:43 INFO      Flagged fraction [auto (per-pointing target-summary)]: p63=0.27, p64=0.25, p65=0.25, p66=0.28, p67=0.25, p68=0.26, p69=0.25 (default 0.25)
+2026-07-05 03:11:43 INFO      N_ant [1610268336_sdp_l0-summary.json (ANT.NAME, 63 antennas)] = 63
+2026-07-05 03:11:43 INFO    ------------------------------------------------------------
+2026-07-05 03:11:43 INFO      Unit p63/cube_1: ['dirty', 'image']
+2026-07-05 03:28:32 INFO        df = 26.125 kHz | n_ant = 63 (1610268336_sdp_l0-summary.json (ANT.NAME, 63 antennas)) | nfac = 1.20 (auto (robust=-0.5)) | flagfrac = 0.27 | theory(mid) = 1.3997 mJy/beam | 4784 ch | PBcor=False
+2026-07-05 03:28:32 INFO        [c1-dirty] median RMS = 2.0049 mJy | RMS/theory = 1.43x | 3sig N_HI(20) = 8.35e+19 | G/W/B = 3817/831/136
+2026-07-05 03:28:32 INFO          kurtosis: 0.0% Bad, 0.7% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 136 ch RMS-bad but Gaussian
+2026-07-05 03:28:32 INFO        [c1-image] median RMS = 2.0016 mJy | RMS/theory = 1.43x | 3sig N_HI(20) = 8.34e+19 | G/W/B = 3874/774/136
+2026-07-05 03:28:32 INFO          kurtosis: 0.0% Bad, 0.3% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 136 ch RMS-bad but Gaussian
+2026-07-05 03:28:37 INFO    ------------------------------------------------------------
+2026-07-05 03:28:37 INFO      Unit p63/cube_2: ['dirty', 'image']
+2026-07-05 03:45:28 INFO        df = 26.125 kHz | n_ant = 63 (1610268336_sdp_l0-summary.json (ANT.NAME, 63 antennas)) | nfac = 1.20 (auto (robust=-0.5)) | flagfrac = 0.27 | theory(mid) = 1.3997 mJy/beam | 4784 ch | PBcor=False
+2026-07-05 03:45:29 INFO        [c2-dirty] median RMS = 2.0049 mJy | RMS/theory = 1.43x | 3sig N_HI(20) = 8.35e+19 | G/W/B = 3817/831/136
+2026-07-05 03:45:29 INFO          kurtosis: 0.0% Bad, 0.7% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 136 ch RMS-bad but Gaussian
+2026-07-05 03:45:29 INFO        [c2-image] median RMS = 1.9845 mJy | RMS/theory = 1.42x | 3sig N_HI(20) = 8.25e+19 | G/W/B = 4062/584/138
+2026-07-05 03:45:29 INFO          kurtosis: 0.1% Bad, 10.3% Warn | 1 ch non-Gaussian w/ RMS OK, 2 ch bad on both, 136 ch RMS-bad but Gaussian
+2026-07-05 03:45:34 INFO    ------------------------------------------------------------
+2026-07-05 03:45:34 INFO      Unit p64/cube_1: ['dirty', 'image']
+2026-07-05 04:02:23 INFO        df = 26.125 kHz | n_ant = 63 (1610268336_sdp_l0-summary.json (ANT.NAME, 63 antennas)) | nfac = 1.20 (auto (robust=-0.5)) | flagfrac = 0.25 | theory(mid) = 1.3824 mJy/beam | 4784 ch | PBcor=False
+2026-07-05 04:02:23 INFO        [c1-dirty] median RMS = 2.4564 mJy | RMS/theory = 1.78x | 3sig N_HI(20) = 1.01e+20 | G/W/B = 0/4654/130
+2026-07-05 04:02:23 INFO          kurtosis: 0.0% Bad, 0.0% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 130 ch RMS-bad but Gaussian
+2026-07-05 04:02:23 INFO        [c1-image] median RMS = 2.4564 mJy | RMS/theory = 1.78x | 3sig N_HI(20) = 1.01e+20 | G/W/B = 0/4654/130
+2026-07-05 04:02:23 INFO          kurtosis: 0.0% Bad, 0.0% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 130 ch RMS-bad but Gaussian
+2026-07-05 04:02:28 INFO    ------------------------------------------------------------
+2026-07-05 04:02:28 INFO      Unit p64/cube_2: ['dirty', 'image']
+2026-07-05 04:19:18 INFO        df = 26.125 kHz | n_ant = 63 (1610268336_sdp_l0-summary.json (ANT.NAME, 63 antennas)) | nfac = 1.20 (auto (robust=-0.5)) | flagfrac = 0.25 | theory(mid) = 1.3824 mJy/beam | 4784 ch | PBcor=False
+2026-07-05 04:19:18 INFO        [c2-dirty] median RMS = 2.4564 mJy | RMS/theory = 1.78x | 3sig N_HI(20) = 1.01e+20 | G/W/B = 0/4654/130
+2026-07-05 04:19:18 INFO          kurtosis: 0.0% Bad, 0.0% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 130 ch RMS-bad but Gaussian
+2026-07-05 04:19:18 INFO        [c2-image] median RMS = 2.4379 mJy | RMS/theory = 1.76x | 3sig N_HI(20) = 9.99e+19 | G/W/B = 0/4656/128
+2026-07-05 04:19:18 INFO          kurtosis: 0.0% Bad, 0.0% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 128 ch RMS-bad but Gaussian
+2026-07-05 04:19:23 INFO    ------------------------------------------------------------
+2026-07-05 04:19:23 INFO      Unit p65/cube_1: ['dirty', 'image']
+2026-07-05 04:36:10 INFO        df = 26.125 kHz | n_ant = 63 (1610268336_sdp_l0-summary.json (ANT.NAME, 63 antennas)) | nfac = 1.20 (auto (robust=-0.5)) | flagfrac = 0.25 | theory(mid) = 1.3803 mJy/beam | 4784 ch | PBcor=False
+2026-07-05 04:36:10 INFO        [c1-dirty] median RMS = 2.6047 mJy | RMS/theory = 1.89x | 3sig N_HI(20) = 1.08e+20 | G/W/B = 0/4648/136
+2026-07-05 04:36:10 INFO          kurtosis: 0.0% Bad, 0.0% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 136 ch RMS-bad but Gaussian
+2026-07-05 04:36:10 INFO        [c1-image] median RMS = 2.6047 mJy | RMS/theory = 1.89x | 3sig N_HI(20) = 1.08e+20 | G/W/B = 0/4648/136
+2026-07-05 04:36:10 INFO          kurtosis: 0.0% Bad, 0.0% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 136 ch RMS-bad but Gaussian
+2026-07-05 04:36:15 INFO    ------------------------------------------------------------
+2026-07-05 04:36:15 INFO      Unit p65/cube_2: ['dirty', 'image']
+2026-07-05 04:53:03 INFO        df = 26.125 kHz | n_ant = 63 (1610268336_sdp_l0-summary.json (ANT.NAME, 63 antennas)) | nfac = 1.20 (auto (robust=-0.5)) | flagfrac = 0.25 | theory(mid) = 1.3803 mJy/beam | 4784 ch | PBcor=False
+2026-07-05 04:53:03 INFO        [c2-dirty] median RMS = 2.6047 mJy | RMS/theory = 1.89x | 3sig N_HI(20) = 1.08e+20 | G/W/B = 0/4648/136
+2026-07-05 04:53:03 INFO          kurtosis: 0.0% Bad, 0.0% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 136 ch RMS-bad but Gaussian
+2026-07-05 04:53:03 INFO        [c2-image] median RMS = 2.5783 mJy | RMS/theory = 1.87x | 3sig N_HI(20) = 1.07e+20 | G/W/B = 0/4648/136
+2026-07-05 04:53:03 INFO          kurtosis: 0.0% Bad, 0.0% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 136 ch RMS-bad but Gaussian
+2026-07-05 04:53:08 INFO    ------------------------------------------------------------
+2026-07-05 04:53:08 INFO      Unit p66/cube_1: ['dirty', 'image']
+2026-07-05 05:09:59 INFO        df = 26.125 kHz | n_ant = 63 (1610268336_sdp_l0-summary.json (ANT.NAME, 63 antennas)) | nfac = 1.20 (auto (robust=-0.5)) | flagfrac = 0.28 | theory(mid) = 1.4051 mJy/beam | 4784 ch | PBcor=False
+2026-07-05 05:09:59 INFO        [c1-dirty] median RMS = 2.3396 mJy | RMS/theory = 1.67x | 3sig N_HI(20) = 9.51e+19 | G/W/B = 0/4654/130
+2026-07-05 05:09:59 INFO          kurtosis: 0.0% Bad, 0.0% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 130 ch RMS-bad but Gaussian
+2026-07-05 05:09:59 INFO        [c1-image] median RMS = 2.3396 mJy | RMS/theory = 1.67x | 3sig N_HI(20) = 9.51e+19 | G/W/B = 0/4654/130
+2026-07-05 05:09:59 INFO          kurtosis: 0.0% Bad, 0.0% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 130 ch RMS-bad but Gaussian
+2026-07-05 05:10:04 INFO    ------------------------------------------------------------
+2026-07-05 05:10:04 INFO      Unit p66/cube_2: ['dirty', 'image']
+2026-07-05 05:26:58 INFO        df = 26.125 kHz | n_ant = 63 (1610268336_sdp_l0-summary.json (ANT.NAME, 63 antennas)) | nfac = 1.20 (auto (robust=-0.5)) | flagfrac = 0.28 | theory(mid) = 1.4051 mJy/beam | 4784 ch | PBcor=False
+2026-07-05 05:26:58 INFO        [c2-dirty] median RMS = 2.3396 mJy | RMS/theory = 1.67x | 3sig N_HI(20) = 9.51e+19 | G/W/B = 0/4654/130
+2026-07-05 05:26:58 INFO          kurtosis: 0.0% Bad, 0.0% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 130 ch RMS-bad but Gaussian
+2026-07-05 05:26:58 INFO        [c2-image] median RMS = 2.3199 mJy | RMS/theory = 1.65x | 3sig N_HI(20) = 9.43e+19 | G/W/B = 0/4655/129
+2026-07-05 05:26:58 INFO          kurtosis: 0.0% Bad, 0.1% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 129 ch RMS-bad but Gaussian
+2026-07-05 05:27:03 INFO    ------------------------------------------------------------
+2026-07-05 05:27:03 INFO      Unit p67/cube_1: ['dirty', 'image']
+2026-07-05 05:43:54 INFO        df = 26.125 kHz | n_ant = 63 (1610268336_sdp_l0-summary.json (ANT.NAME, 63 antennas)) | nfac = 1.20 (auto (robust=-0.5)) | flagfrac = 0.25 | theory(mid) = 1.3773 mJy/beam | 4783 ch | PBcor=False
+2026-07-05 05:43:54 INFO        [c1-dirty] median RMS = 3.1149 mJy | RMS/theory = 2.26x | 3sig N_HI(20) = 1.28e+20 | G/W/B = 0/4588/195
+2026-07-05 05:43:54 INFO          kurtosis: 0.0% Bad, 0.0% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 195 ch RMS-bad but Gaussian
+2026-07-05 05:43:54 INFO        [c1-image] median RMS = 3.1149 mJy | RMS/theory = 2.26x | 3sig N_HI(20) = 1.28e+20 | G/W/B = 0/4588/195
+2026-07-05 05:43:54 INFO          kurtosis: 0.0% Bad, 0.0% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 195 ch RMS-bad but Gaussian
+2026-07-05 05:43:59 INFO    ------------------------------------------------------------
+2026-07-05 05:43:59 INFO      Unit p67/cube_2: ['dirty', 'image']
+2026-07-05 06:00:48 INFO        df = 26.125 kHz | n_ant = 63 (1610268336_sdp_l0-summary.json (ANT.NAME, 63 antennas)) | nfac = 1.20 (auto (robust=-0.5)) | flagfrac = 0.25 | theory(mid) = 1.3773 mJy/beam | 4783 ch | PBcor=False
+2026-07-05 06:00:48 INFO        [c2-dirty] median RMS = 3.1149 mJy | RMS/theory = 2.26x | 3sig N_HI(20) = 1.28e+20 | G/W/B = 0/4588/195
+2026-07-05 06:00:48 INFO          kurtosis: 0.0% Bad, 0.0% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 195 ch RMS-bad but Gaussian
+2026-07-05 06:00:48 INFO        [c2-image] median RMS = 3.0715 mJy | RMS/theory = 2.23x | 3sig N_HI(20) = 1.26e+20 | G/W/B = 0/4591/192
+2026-07-05 06:00:48 INFO          kurtosis: 0.0% Bad, 1.4% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 192 ch RMS-bad but Gaussian
+2026-07-05 06:00:53 INFO    ------------------------------------------------------------
+2026-07-05 06:00:53 INFO      Unit p68/cube_1: ['dirty', 'image']
+2026-07-05 06:17:48 INFO        df = 26.125 kHz | n_ant = 63 (1610268336_sdp_l0-summary.json (ANT.NAME, 63 antennas)) | nfac = 1.20 (auto (robust=-0.5)) | flagfrac = 0.26 | theory(mid) = 1.3850 mJy/beam | 4783 ch | PBcor=False
+2026-07-05 06:17:48 INFO        [c1-dirty] median RMS = 3.7574 mJy | RMS/theory = 2.71x | 3sig N_HI(20) = 1.55e+20 | G/W/B = 0/4551/232
+2026-07-05 06:17:48 INFO          kurtosis: 0.0% Bad, 24.7% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 232 ch RMS-bad but Gaussian
+2026-07-05 06:17:48 INFO        [c1-image] median RMS = 3.7574 mJy | RMS/theory = 2.71x | 3sig N_HI(20) = 1.55e+20 | G/W/B = 0/4551/232
+2026-07-05 06:17:48 INFO          kurtosis: 0.0% Bad, 24.7% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 232 ch RMS-bad but Gaussian
+2026-07-05 06:17:53 INFO    ------------------------------------------------------------
+2026-07-05 06:17:53 INFO      Unit p68/cube_2: ['dirty', 'image']
+2026-07-05 06:34:58 INFO        df = 26.125 kHz | n_ant = 63 (1610268336_sdp_l0-summary.json (ANT.NAME, 63 antennas)) | nfac = 1.20 (auto (robust=-0.5)) | flagfrac = 0.26 | theory(mid) = 1.3850 mJy/beam | 4783 ch | PBcor=False
+2026-07-05 06:34:58 INFO        [c2-dirty] median RMS = 3.7574 mJy | RMS/theory = 2.71x | 3sig N_HI(20) = 1.55e+20 | G/W/B = 0/4551/232
+2026-07-05 06:34:58 INFO          kurtosis: 0.0% Bad, 24.7% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 232 ch RMS-bad but Gaussian
+2026-07-05 06:34:58 INFO        [c2-image] median RMS = 3.6887 mJy | RMS/theory = 2.66x | 3sig N_HI(20) = 1.52e+20 | G/W/B = 0/4559/224
+2026-07-05 06:34:58 INFO          kurtosis: 0.0% Bad, 73.0% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 224 ch RMS-bad but Gaussian
+2026-07-05 06:35:03 INFO    ------------------------------------------------------------
+2026-07-05 06:35:03 INFO      Unit p69/cube_1: ['dirty', 'image']
+2026-07-05 06:51:49 INFO        df = 26.125 kHz | n_ant = 63 (1610268336_sdp_l0-summary.json (ANT.NAME, 63 antennas)) | nfac = 1.20 (auto (robust=-0.5)) | flagfrac = 0.25 | theory(mid) = 1.3820 mJy/beam | 4784 ch | PBcor=False
+2026-07-05 06:51:49 INFO        [c1-dirty] median RMS = 1.9739 mJy | RMS/theory = 1.43x | 3sig N_HI(20) = 8.09e+19 | G/W/B = 4352/311/121
+2026-07-05 06:51:49 INFO          kurtosis: 0.0% Bad, 0.0% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 121 ch RMS-bad but Gaussian
+2026-07-05 06:51:49 INFO        [c1-image] median RMS = 1.9739 mJy | RMS/theory = 1.43x | 3sig N_HI(20) = 8.09e+19 | G/W/B = 4352/311/121
+2026-07-05 06:51:49 INFO          kurtosis: 0.0% Bad, 0.0% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 121 ch RMS-bad but Gaussian
+2026-07-05 06:51:54 INFO    ------------------------------------------------------------
+2026-07-05 06:51:54 INFO      Unit p69/cube_2: ['dirty', 'image']
+2026-07-05 07:08:44 INFO        df = 26.125 kHz | n_ant = 63 (1610268336_sdp_l0-summary.json (ANT.NAME, 63 antennas)) | nfac = 1.20 (auto (robust=-0.5)) | flagfrac = 0.25 | theory(mid) = 1.3820 mJy/beam | 4784 ch | PBcor=False
+2026-07-05 07:08:44 INFO        [c2-dirty] median RMS = 1.9739 mJy | RMS/theory = 1.43x | 3sig N_HI(20) = 8.09e+19 | G/W/B = 4352/311/121
+2026-07-05 07:08:44 INFO          kurtosis: 0.0% Bad, 0.0% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 121 ch RMS-bad but Gaussian
+2026-07-05 07:08:44 INFO        [c2-image] median RMS = 1.9587 mJy | RMS/theory = 1.42x | 3sig N_HI(20) = 8.03e+19 | G/W/B = 4472/194/118
+2026-07-05 07:08:44 INFO          kurtosis: 0.0% Bad, 0.0% Warn | 0 ch non-Gaussian w/ RMS OK, 0 ch bad on both, 118 ch RMS-bad but Gaussian
+2026-07-05 07:08:50 INFO      Per-channel CSV -> qa_output/1610268336_sdp_l0_channel_qa.csv
+2026-07-05 07:08:50 INFO      Band summary CSV -> qa_output/1610268336_sdp_l0_band_summary.csv
+2026-07-05 07:08:50 INFO      Checklist CSV -> qa_output/1610268336_sdp_l0_checklist.csv
+2026-07-05 07:08:52 INFO      HTML report -> qa_output/1610268336_sdp_l0_qa_report.html (101.0 MB)
+2026-07-05 07:13:06 INFO      PNGs -> qa_output/pngs/1610268336_sdp_l0 (84 files)
+2026-07-05 07:13:06 INFO    Survey rollup -> qa_output/qa_survey_summary.csv (100 rows) and qa_survey_summary.json
+2026-07-05 07:13:06 INFO    ======================================================================
+2026-07-05 07:13:06 INFO    MASTER INDEX -> qa_output/qa_index.html (0.00 MB)
+2026-07-05 07:13:06 INFO       Open this one file to browse all sessions.
+2026-07-05 07:13:06 INFO    ======================================================================
+2026-07-05 07:13:06 INFO    Done. Total wall time: 51834.8 s

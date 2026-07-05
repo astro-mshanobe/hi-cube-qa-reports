@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MeerKAT HI Cube QA</title>
+  <style>
+    html, body { height:100%; margin:0; }
+    body { background:#0F1117; color:#E0E0E0;
+            font-family:'Inter',Arial,sans-serif; display:flex; }
+    #sidebar { width:270px; min-width:270px; height:100vh; overflow-y:auto;
+                background:#13161F; border-right:2px solid #2E75B6;
+                display:flex; flex-direction:column; }
+    #sidebar h1 { font-size:1.05em; margin:0; padding:16px 18px 4px 18px; }
+    #sidebar .sub { font-size:0.78em; color:#8aa; padding:0 18px 12px 18px;
+                     border-bottom:1px solid #2A2D35; }
+    ul { list-style:none; margin:0; padding:8px; flex:1; }
+    li.sess { position:relative; padding:10px 12px; margin:4px 2px;
+               border-radius:6px; cursor:pointer; background:#1A1D26;
+               border:1px solid transparent; }
+    li.sess:hover { border-color:#2E75B6; }
+    li.sess.active { background:#222838; border-color:#2E75B6; }
+    .sess-id { font-weight:600; font-size:0.92em; color:#cfe6f5; }
+    .sess-meta { font-size:0.76em; color:#9aa; margin-top:2px; }
+    .sess-prod { color:#7a8; }
+    .grade { position:absolute; top:10px; right:10px; font-size:0.68em;
+              font-weight:700; color:#fff; padding:1px 7px; border-radius:10px; }
+    #sidebar .foot { font-size:0.72em; color:#556; padding:12px 18px;
+                      border-top:1px solid #2A2D35; }
+    #viewer { flex:1; height:100vh; border:0; background:#0F1117; }
+    </style>
+</head>
+<body>
+  <nav id="sidebar">
+    <h1>&#128225; MeerKAT HI Cube QA</h1>
+    <div class="sub">4 sessions &middot; click to open</div>
+    <ul>
+      <li class="sess active" data-src="1598036468_sdp_l0_qa_report.html"><div class="sess-id">1598036468_sdp_l0</div><div class="sess-meta">5 pointings &middot; 12 units</div><div class="sess-meta sess-prod">dirty, image</div><span class="grade" style="background:#C0392B;">Bad</span></li>
+<li class="sess" data-src="1609151470_sdp_l0_qa_report.html"><div class="sess-id">1609151470_sdp_l0</div><div class="sess-meta">6 pointings &middot; 12 units</div><div class="sess-meta sess-prod">dirty, image</div><span class="grade" style="background:#C0392B;">Bad</span></li>
+<li class="sess" data-src="1610184417_sdp_l0_qa_report.html"><div class="sess-id">1610184417_sdp_l0</div><div class="sess-meta">6 pointings &middot; 12 units</div><div class="sess-meta sess-prod">dirty, image</div><span class="grade" style="background:#F39C12;">Warn</span></li>
+<li class="sess" data-src="1610268336_sdp_l0_qa_report.html"><div class="sess-id">1610268336_sdp_l0</div><div class="sess-meta">7 pointings &middot; 14 units</div><div class="sess-meta sess-prod">dirty, image</div><span class="grade" style="background:#F39C12;">Warn</span></li>
+
+    </ul>
+    <div class="foot">GAMA G23 &middot; CARACal &middot; one report per session</div>
+  </nav>
+  <iframe id="viewer" src="1598036468_sdp_l0_qa_report.html" title="session report"></iframe>
+  <script>
+    var items = document.querySelectorAll('li.sess');
+    var viewer = document.getElementById('viewer');
+    items.forEach(function(li){
+      li.addEventListener('click', function(){
+        var src = li.getAttribute('data-src');
+        if (!src) return;
+        viewer.src = src;
+        items.forEach(function(x){ x.classList.remove('active'); });
+        li.classList.add('active');
+      });
+    });
+    </script>
+</body>
+</html>
